@@ -1,0 +1,129 @@
+{
+  "pages": [
+    {
+      "path": "pages/splash/index",
+      "style": {
+        "navigationBarTitleText": "稳啦",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/auth/index",
+      "style": {
+        "navigationBarTitleText": "稳啦",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/guide/index",
+      "style": {
+        "navigationBarTitleText": "稳啦",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/welcome/index",
+      "style": {
+        "navigationBarTitleText": "稳啦",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "面试管理",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/interview/list",
+      "style": {
+        "navigationBarTitleText": "面试列表",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/interview/detail",
+      "style": {
+        "navigationBarTitleText": "面试详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/interview/edit",
+      "style": {
+        "navigationBarTitleText": "添加面试",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/interview/select-resume",
+      "style": {
+        "navigationBarTitleText": "选择简历",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/analysis/index",
+      "style": {
+        "navigationBarTitleText": "分析",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/analysis/detail",
+      "style": {
+        "navigationBarTitleText": "面试分析",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/analysis/loading",
+      "style": {
+        "navigationBarTitleText": "面试复盘",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/analysis/fail",
+      "style": {
+        "navigationBarTitleText": "面试复盘",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/resume/list",
+      "style": {
+        "navigationBarTitleText": "简历库",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/resume/upload",
+      "style": {
+        "navigationBarTitleText": "上传简历",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/index",
+      "style": {
+        "navigationBarTitleText": "设置",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "稳啦",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#F5F5F5"
+  }
+}

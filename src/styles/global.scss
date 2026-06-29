@@ -1,0 +1,36 @@
+@import './variables.scss';
+
+page {
+  height: 100%;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+#app {
+  height: 100%;
+  overflow: hidden;
+}
+
+@font-face {
+  font-family: 'remixicon';
+  src: url('https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.woff') format('woff'),
+       url('https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.ri {
+  font-family: 'remixicon' !important;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
